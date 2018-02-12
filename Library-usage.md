@@ -32,3 +32,14 @@ ___
 void preprocess(baslike_t* script);
 ```
 *INTERNAL* Preprocesses `script` to find functions and labels.
+___
+```C
+void scriptoutput(baslike_t* script, char* fmt, ...);
+```
+Outputs formatted text to the script output string.
+___
+```C
+typedef int (*baslinkedfunc_t)(baslike_t*);
+void linkfunction(baslike_t* script, baslinkedfunc_t function, char* name);
+```
+Links a C function to a BASLIKE function with the name `name`.
