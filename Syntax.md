@@ -1,6 +1,9 @@
 ## Syntax
 From easiest to most complicated (ish) and using almost entirely code examples.
 
+### Memory
+An important thing to know about `BASLIKE` is the way "memory" works. There are (as of 0.8.1) currently 8 memory addresses available. There's also a snapshot buffer with the same size but there's a section for that. Each address stores a single 32bit integer which means no floating point numbers or massive numbers.
+
 ### Comments
 Anything in between parenthesis gets ignored by the pre-pre-processor so the follow is valid syntax
 ```
@@ -77,3 +80,9 @@ CAL F <30,1337>
 CAL F <18,463>
 CAL F <54,183>
 ```
+
+### Memory snapshots
+In some cases it might be important to push and pop the memory stack for algorithms that require a lot of memory addresses. For this there is a snapshot buffer and 2 operations called `PUSH` and `POP`. `PUSH` copies the current memory buffer to the snapshot buffer and `POP` does the reverse.
+
+### The `RET` register.
+There is another standalone register apart from the 2 main ones that stores the return value of functions called `RET`. For the most part it acts exactly the same as `MDX` without requiring a memory address.
