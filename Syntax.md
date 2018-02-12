@@ -22,7 +22,7 @@ MDX 1 (Set read register to position 1 in memory)
 MDS MDX (Set write register to whatever value is at position {in this case} 1 in memory)
 ```
 
-### IF statements
+### If statements
 If statements are split into 3 different operations, `IFE`, `IFL`, and `IFG` meaning `Equal to`, `Less than`, and `Greater than`. There's also `ELS` for your typical else statement and `ENF` which ends the if statement and must be used after `ELS` or at the end of your if block. All of the if statements require either a number, argument, or `MDX`. Example:
 ```
 MDS 1
