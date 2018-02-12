@@ -5,7 +5,7 @@ From easiest to most complicated (ish) and using almost entirely code examples.
 An important thing to know about `BASLIKE` is the way "memory" works. There are (as of 0.8.1) currently 8 memory addresses available. There's also a snapshot buffer with the same size but there's a section for that. Each address stores a single 32bit integer which means no floating point or massive numbers.
 
 ### Comments
-Anything in between parenthesis gets ignored by the pre-pre-processor so the follow is valid syntax
+Anything in between parenthesis gets ignored by the pre-pre-processor so the following is valid syntax
 ```
 MDS 0
 ADD 5
