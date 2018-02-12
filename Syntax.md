@@ -50,6 +50,12 @@ PRN YUP_THATS_X
 DEF Y
 ```
 
+### Looping
+There is no standard "FOR" or "WHILE" registers and as such you need to use a memory address as an iterator, an `IFL` call, and a label to do loops, it's actually fairly easy and isn't any faster than if I had implemented a "FOR" operation. Example:
+```
+
+```
+
 ### Functions and arguments
 So functions require a bit more explaining and I'll do that best I can then show a code example of a simple hashing algorithm using 2 integers. Functions are defined using the same method as labels but use `FNC` instead of `DEF` and come with the same lack of safety against redefinition. You can pass arguments to functions and can be checked using `ARG#` where `#` is some number between 0 and 9 meaning a max of 10 arguments. Arguments can be used in if blocks and Math operations and *only* inside a function. Calling a function is fairly simple, just use `CAL FUNC_NAME` but you can also provide arguments to the function by also adding `<args,here>` after the function name. There are 3 different kinds of arguments, Registers, Numbers, and Memory locations. Registers are passed by just using their name such as `MDS`. Numbers are obvious, you just put a number. Memory locations are passed as `#` and then some number between 0 and the memory max (currently as of 0.8.1 that max is `8`). Here is an example:
 ```
