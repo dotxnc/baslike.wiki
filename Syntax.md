@@ -53,7 +53,15 @@ DEF Y
 ### Looping
 There is no standard "FOR" or "WHILE" registers and as such you need to use a memory address as an iterator, an `IFL` call, and a label to do loops, it's actually fairly easy and isn't any faster than if I had implemented a "FOR" operation. Example:
 ```
-
+DEF L
+MDS 0
+IFL 20
+    (Do something)
+    (Iterate and loop)
+    MDS 0
+    ADD 1
+    JMP L
+ENF
 ```
 
 ### Functions and arguments
