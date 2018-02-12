@@ -73,26 +73,28 @@ So functions require a bit more explaining and I'll do that best I can then show
 (s{n} = n*{n+1}/2)
 
 FNC S
-    MDS 6
-    MDX 6
+    MDS 1
+    MDX 1
     SET ARG0
     ADD 1
-    MUL MDX
+    MUL ARG0
     DIV 2
+    RET MDX
 END
 FNC F
-    MDS 7
+    MDS 0
     SET ARG0
     ADD ARG1
-    CAL S <MDS>
+    CAL S <#0>
+    MDS 0
+    SET RET
     ADD ARG0
     PRN MDS
+    RET MDS
 END
-MDS 7
+
 PRN HASHES:
-CAL F <30,1337>
-CAL F <18,463>
-CAL F <54,183>
+CAL F <14,32>
 ```
 
 ### Memory snapshots
